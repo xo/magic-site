@@ -67,7 +67,8 @@ export.
 
 ## W7. Publish the site with the workflow
 
-A maintainer sets the source of GitHub Pages to "GitHub Actions", sets the
-variable `PAGES_ENABLED` of the repository to `true`, and turns on "Enforce
-HTTPS". Until then, Pages builds the files of `main` as they are. See
+On 2026-12-11, the source of GitHub Pages became "GitHub Actions", and the
+variable `PAGES_ENABLED` of the repository became `true`. The workflow
+publishes the site from `main`. One step is left: turn on "Enforce HTTPS"
+when the name `magic.xoxo.sh` resolves and GitHub has its certificate. See
 `docs/DEPLOY.md`.

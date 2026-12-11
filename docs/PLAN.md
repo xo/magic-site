@@ -18,8 +18,8 @@ easy to read for a coding agent.
 
 The maintainers answer these. Do not decide one on your own.
 
-1. The source of GitHub Pages is still the branch `main`, and the variable
-   `PAGES_ENABLED` is not set. W7 holds the change of the settings.
+1. The name `magic.xoxo.sh` did not resolve on 2026-12-11. When it does,
+   "Enforce HTTPS" can be turned on (W7).
 2. Is a demo of about 3 MB with gzip right for the page, or must the demo
    hold only the package `magic`, which is smaller? W4 measures it.
 3. Does the site get a sign-in service for the editor, as `CMS_AUTH_URL`, or
