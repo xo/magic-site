@@ -1,0 +1,10 @@
+# The pages of the group "Find embedded files" of the sidebar, about the
+# package walk.
+name: walk
+label: Find embedded files
+folder: src/content/docs/walk
+extension: md
+format: frontmatter
+create: true
+slug: "{{slug}}"
+sortable_fields: [title]

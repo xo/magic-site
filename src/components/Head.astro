@@ -1,0 +1,86 @@
+---
+// Starlight's head, with the link to the Markdown twin of the page, for
+// agents, the JSON-LD of the page, for search engines (D9), the copy button
+// of the code blocks of Go, and the script of the demo.
+import Default from "@astrojs/starlight/components/Head.astro";
+import { defaultSite, magicVersion, modulePath, summary } from "../lib/site.mjs";
+
+const site = Astro.site ?? new URL(defaultSite);
+const path = Astro.url.pathname.replace(/\/$/, "");
+const twin = (path === "" ? "/index" : path) + ".md";
+const route = Astro.locals.starlightRoute;
+const title = route.entry.data.title;
+const description = route.entry.data.description ?? summary;
+const pageURL = new URL(path === "" ? "/" : path + "/", site).href;
+
+const softwareID = new URL("/#software", site).href;
+const websiteID = new URL("/#website", site).href;
+const software = {
+  "@type": "SoftwareSourceCode",
+  "@id": softwareID,
+  name: "magic",
+  description: summary,
+  url: site.href,
+  codeRepository: `https://${modulePath}`,
+  programmingLanguage: { "@type": "ComputerLanguage", name: "Go" },
+  runtimePlatform: "Go",
+  license: "https://opensource.org/license/mit",
+  version: magicVersion(),
+  sameAs: [`https://pkg.go.dev/${modulePath}`, `https://${modulePath}`],
+};
+const website = {
+  "@type": "WebSite",
+  "@id": websiteID,
+  name: "magic",
+  url: site.href,
+  description: summary,
+  about: { "@id": softwareID },
+};
+
+// The home page describes the package. Every other page is an article about
+// it, with its place in the site.
+let graph: object[];
+if (path === "") {
+  graph = [website, software];
+} else {
+  // A group of the sidebar has no page of its own, and a crumb needs an
+  // address, so the trail is the home page and the page.
+  const crumbs = [{ name: "magic", url: site.href }];
+  crumbs.push({ name: title, url: pageURL });
+  graph = [
+    {
+      "@type": "TechArticle",
+      "@id": pageURL + "#article",
+      headline: title,
+      description,
+      url: pageURL,
+      inLanguage: "en",
+      isPartOf: { "@id": websiteID },
+      about: { "@id": softwareID },
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: crumbs.map((c, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: c.name,
+        item: c.url,
+      })),
+    },
+  ];
+}
+const jsonld = JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replaceAll(
+  "<",
+  "\\u003c"
+);
+---
+
+<Default>
+  <slot />
+</Default>
+<link rel="alternate" type="text/markdown" href={twin} title="This page as Markdown" />
+<script type="application/ld+json" set:html={jsonld} />
+<script>
+  import "../scripts/code.ts";
+  import "../scripts/demo.ts";
+</script>

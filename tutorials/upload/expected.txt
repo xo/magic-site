@@ -1,0 +1,8 @@
+PDF: 200 accepted application/pdf, 51 bytes
+  http.DetectContentType says application/pdf
+PNG: 200 accepted image/png, 29 bytes
+  http.DetectContentType says image/png
+ELF: 415 not allowed: ELF 64-bit LSB executable, x86-64, version 1 (SYSV)
+  http.DetectContentType says application/octet-stream
+shell script: 415 not allowed: POSIX shell script, ASCII text executable
+  http.DetectContentType says text/plain; charset=utf-8

@@ -1,0 +1,6 @@
+the image holds 955 bytes
+0x000100  gzip     gzip compressed data, original file name: "kernel.bin", operating system: unknown, timestamp: 2026-01-02 03:04:05, total size: 43 bytes
+          member decompressed.bin, 448 bytes
+0x000200  zip      ZIP archive, version: 2.0, file count: 2, total size: 315 bytes
+          member etc/hostname, 7 bytes
+          member etc/version, 6 bytes

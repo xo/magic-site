@@ -1,0 +1,12 @@
+samples/cbz.cbz
+  magic:     application/zip, Zip archive data, made by v2.0, extract using at least v2.0, last modified Jan 00 1980 00:00:00, uncompressed size 67, method=store
+  container: application/vnd.comicbook+zip, Comic book archive (zip container)
+samples/encrypted.docx
+  magic:     application/encrypted, CDFV2 Encrypted
+  container: application/encrypted, Microsoft Office Open XML document, encrypted
+samples/ora.ora
+  magic:     application/zip, Zip data (MIME type "image/openraster"?)
+  container: image/openraster, OpenRaster image
+samples/xps.xps
+  magic:     application/octet-stream, Microsoft OOXML
+  container: application/vnd.ms-xpsdocument, XPS document

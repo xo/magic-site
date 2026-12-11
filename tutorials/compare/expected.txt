@@ -1,0 +1,60 @@
+data.json
+  magic:    application/json
+  net/http: text/plain
+  mimetype: application/json
+  filetype: -
+  magic describes it as: JSON text data
+docx.docx
+  magic:    application/vnd.openxmlformats-officedocument.wordprocessingml.document
+  net/http: application/zip
+  mimetype: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+  filetype: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+  magic describes it as: Microsoft Word 2007+
+fb2.fb2
+  magic:    text/xml
+  net/http: text/xml
+  mimetype: text/xml
+  filetype: -
+  magic describes it as: XML 1.0 document, ASCII text
+pgm.pgm
+  magic:    image/x-portable-graymap
+  net/http: text/plain
+  mimetype: image/x-portable-graymap
+  filetype: -
+  magic describes it as: Netpbm image data, size = 24 x 7, greymap, ASCII text
+script.sh
+  magic:    text/x-shellscript
+  net/http: text/plain
+  mimetype: text/x-shellscript
+  filetype: -
+  magic describes it as: POSIX shell script, ASCII text executable
+table.csv
+  magic:    text/csv
+  net/http: text/plain
+  mimetype: text/csv
+  filetype: -
+  magic describes it as: CSV ASCII text
+tzfile
+  magic:    application/octet-stream
+  net/http: application/octet-stream
+  mimetype: application/tzif
+  filetype: -
+  magic describes it as: timezone data (fat), version 2, 16 gmt time flags, 16 std time flags, no leap seconds, 77 transition times, 16 local time types, 34 abbreviation chars
+utf8.txt
+  magic:    text/plain
+  net/http: text/plain
+  mimetype: text/plain
+  filetype: -
+  magic describes it as: Unicode text, UTF-8 text
+xlsx.xlsx
+  magic:    application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+  net/http: application/zip
+  mimetype: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+  filetype: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+  magic describes it as: Microsoft Excel 2007+
+xps.xps
+  magic:    application/octet-stream
+  net/http: application/zip
+  mimetype: application/zip
+  filetype: application/zip
+  magic describes it as: Microsoft OOXML

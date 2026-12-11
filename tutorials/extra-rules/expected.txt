@@ -1,0 +1,6 @@
+samples/fb2.fb2
+  libmagic:       text/xml, XML 1.0 document, ASCII text, []
+  WithExtraRules: application/x-fictionbook+xml, FictionBook document, [fb2]
+samples/emf.emf
+  libmagic:       application/octet-stream, Windows Enhanced Metafile (EMF) image data version 0x10000, []
+  WithExtraRules: image/emf, Windows Enhanced Metafile (EMF) image data version 0x10000, [emf]

@@ -1,0 +1,10 @@
+samples/doc.doc
+  first match: Composite Document File V2 Document, Cannot read short stream
+  match 1:     Composite Document File V2 Document, Cannot read short stream
+  match 2:     OLE 2 Compound Document, v3.62, SecID 0x1, Mini FAT start sector 0x2 : Microsoft Word 97-2003 document or template
+  match 3:     data
+samples/msi.msi
+  first match: Composite Document File V2 Document, Cannot read short stream
+  match 1:     Composite Document File V2 Document, Cannot read short stream
+  match 2:     OLE 2 Compound Document, v3.62, SecID 0x1, Mini FAT start sector 0x4 : Microsoft Windows Installer Package or validation module
+  match 3:     data

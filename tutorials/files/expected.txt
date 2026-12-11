@@ -1,0 +1,8 @@
+samples/pgm.pgm: Netpbm image data, size = 24 x 7, greymap, ASCII text
+samples/pgm.pgm: image/x-portable-graymap; charset=us-ascii
+samples/utf8.txt: Unicode text, UTF-8 text
+samples/utf8.txt: text/plain; charset=utf-8
+samples/xlsx.xlsx: Microsoft Excel 2007+
+samples/xlsx.xlsx: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet; charset=binary
+samples: directory, inode/directory
+missing.png does not exist: true

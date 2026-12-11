@@ -1,0 +1,10 @@
+default:
+  description "cannot open `missing.png' (No such file or directory)", error <nil>
+WithErrors:
+  description "", error magic: cannot stat `missing.png' (No such file or directory)
+  the description failed: true
+  the MIME type failed:   true
+a context that is done:
+  magic: the detection stopped: context canceled
+  errors.Is(err, magic.ErrStopped): true
+  errors.Is(err, context.Canceled): true

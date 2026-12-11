@@ -1,0 +1,12 @@
+site/index.html: HTML document, ASCII text
+site/index.html: text/html; charset=us-ascii
+site/data.json: JSON text data
+site/data.json: application/json; charset=us-ascii
+site/empty.txt: empty
+site/empty.txt: inode/x-empty; charset=binary
+site/logo.svg: SVG Scalable Vector Graphics image
+site/logo.svg: image/svg+xml; charset=us-ascii
+site/static: directory
+site/static: inode/directory; charset=binary
+site/missing.png: cannot open `site/missing.png' (No such file or directory)
+site/missing.png: cannot open `site/missing.png' (No such file or directory)

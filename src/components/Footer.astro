@@ -1,0 +1,26 @@
+---
+// Starlight's footer, with a link to the Markdown twin of the page, for a
+// reader or an agent that does not read the head (D9).
+import Default from "@astrojs/starlight/components/Footer.astro";
+
+const path = Astro.url.pathname.replace(/\/$/, "");
+const twin = (path === "" ? "/index" : path) + ".md";
+---
+
+<Default>
+  <slot />
+</Default>
+<p class="mg-twin">
+  <a href={twin} type="text/markdown">
+    This page as Markdown
+  </a>{" "}
+  ·<a href="/llms.txt">llms.txt</a>
+</p>
+
+<style>
+  .mg-twin {
+    margin-top: 1rem;
+    color: var(--sl-color-gray-3);
+    font-size: var(--sl-text-sm);
+  }
+</style>

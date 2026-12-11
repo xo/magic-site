@@ -1,0 +1,9 @@
+Without an option:
+  gzip compressed data, was "prices.csv", last modified: Fri Jan  2 03:04:05 2026, original size modulo 2^32 32
+  application/gzip; charset=binary
+WithDecompress:
+  CSV ASCII text (gzip compressed data, was "prices.csv", last modified: Fri Jan  2 03:04:05 2026, original size modulo 2^32 32)
+  text/csv; charset=us-ascii compressed-encoding=application/gzip; charset=binary
+WithUncompressNoReport:
+  CSV ASCII text
+  text/csv; charset=us-ascii

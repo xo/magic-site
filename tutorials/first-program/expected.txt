@@ -1,0 +1,8 @@
+Description: GIF image data, version 89a, 320 x 200
+MIME:        image/gif
+Charset:     binary
+ContentType: image/gif; charset=binary
+Extensions:  [gif]
+
+Description: POSIX shell script, ASCII text executable
+ContentType: text/x-shellscript; charset=us-ascii
