@@ -5,7 +5,7 @@ go 1.27
 require (
 	github.com/gabriel-vasile/mimetype v1.4.16
 	github.com/h2non/filetype v1.1.3
-	github.com/xo/magic v0.10.4
+	github.com/xo/magic v0.10.5
 	github.com/xo/magic/compress/xz v0.10.1
 	github.com/xo/magic/compress/zstd v0.6.0
 )
