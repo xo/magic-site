@@ -23,7 +23,6 @@ export default defineConfig({
       logo: { src: "./src/assets/logo.svg", replacesTitle: true, alt: "magic" },
       favicon: "/favicon.svg",
       social: [{ icon: "github", label: "GitHub", href: "https://github.com/xo/magic" }],
-      editLink: { baseUrl: "https://github.com/xo/magic-site/edit/main/" },
       customCss: ["./src/styles/site.css"],
       // The image that a link to the site shows in a chat or a feed (D9).
       head: [
